@@ -6,6 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="WebAppCraft helps businesses build professional, responsive, and customized digital solutions.">
   <title>WebAppCraft.id | Professional Digital Solutions for Your Business</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="image/logooo.jpg.jpeg">
+  <link rel="apple-touch-icon" href="image/logo-webappcraft.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -32,7 +34,23 @@
     header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.92); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(229,235,242,.8); }
     .nav { height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { display: flex; align-items: center; gap: 11px; font: 800 19px Manrope, sans-serif; letter-spacing: -.7px; color: var(--navy); }
-    .brand-mark { width: 37px; height: 37px; display: grid; place-items: center; color: white; border-radius: 12px; background: var(--navy); font-size: 17px; }
+   .brand-mark {
+  width: auto;
+  height: 37px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+}
+
+.brand-mark img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
     .nav-links { display: flex; align-items: center; gap: 29px; color: #536176; font-size: 13px; font-weight: 600; }
     .nav-links a:hover { color: var(--navy); }
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 13px 20px; border-radius: 10px; font-size: 13px; font-weight: 700; transition: .25s ease; border: 1px solid transparent; cursor: pointer; }
@@ -146,8 +164,7 @@
     .cta .btn { margin-top:25px;background:white;color:var(--navy); }
     footer { background:#0b1d33;color:#c1ccda;padding:48px 0 22px; }
     .footer-grid { display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:45px;padding-bottom:35px; }
-    footer .brand { color:white; }
-    footer .brand-mark { background:white;color:var(--navy); }
+    footer .brand-mark { background: white; color: var(--navy); }
     .footer-about p { max-width:350px;color:#9eafc2;font-size:12px;margin-top:17px; }
     footer h4 { color:white;font:700 13px Manrope;margin-bottom:13px; }
     footer ul { list-style:none; }
@@ -364,13 +381,20 @@
     justify-content: flex-start;
   }
 }
-  </style>
+</style>
 </head>
 <body>
   <div class="topline"></div>
   <header>
     <div class="container nav">
-      <a class="brand" href="#home"><span class="brand-mark">W</span> WebAppCraft.id<span style="color:#6687aa">.</span></a>
+      <a class="brand" href="#home">
+  <span class="brand-mark">
+    <img src="image/logooo.jpg.jpeg" alt="WebAppCraft.id logo">
+  </span>
+  WebAppCraft.id
+
+  </span>
+</a>
       <nav class="nav-links" id="navLinks">
         <a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#process">Our Process</a><a href="#contact">Contact</a>
       </nav>
@@ -570,7 +594,7 @@
           <!-- PPT / Design Project -->
           <article class="portfolio-item" data-category="design">
             <div class="portfolio-media">
-              <img src="assets/portfolio/ppt-1.jpg"
+              <img src="image\ppt.png"
                    alt="Presentation design project">
               <span class="portfolio-category">Presentation Design</span>
             </div>
@@ -602,7 +626,7 @@
           <!-- Company Profile -->
           <article class="portfolio-item" data-category="website">
             <div class="portfolio-media">
-              <img src="assets/portfolio/company-profile.jpg"
+              <img src="image\corporate.png"
                    alt="Company profile website">
               <span class="portfolio-category">Company Profile</span>
             </div>
@@ -689,20 +713,28 @@
   </main>
 
   <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-about"><a class="brand" href="#home"><span class="brand-mark">W</span> WebAppCraft.id</a><p>Your digital partner for building professional, responsive, and customized websites and digital solutions.</p></div>
-        <div><h4>Navigation</h4><ul><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#process">Our Process</a></li></ul></div>
-        <div><h4>Get in Touch</h4><ul><li><a href="https://www.instagram.com/webappcraft.id?dmpr=amZidWt6cHVpMTJu" target="_blank" rel="noopener">Instagram</a></li><li><a href="mailto:webappcraft.id@gmail.com">webappcraft.id@gmail.com</a></li><li>
-          <a href="https://wa.me/6287886560386?text=Halo%20WebAppCraft%2C%20saya%20ingin%20konsultasi%20proyek."
-             target="_blank" rel="noopener">
-            Contact Us via WhatsApp ↗
-          </a>
-        </li></ul></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="#home">
+          <span class="brand-mark">
+            <img src="image/logooo.jpg.jpeg" alt="WebAppCraft.id logo">
+          </span>
+          WebAppCraft.id
+        </a>
+        <p>Your digital partner for building professional, responsive, and customized websites and digital solutions.</p>
       </div>
-      <div class="copyright"><span>© 2026 WebAppCraft.id. All rights reserved.</span><span>Designed with purpose. Built for growth.</span></div>
+      <div><h4>Navigation</h4><ul><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#process">Our Process</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li><a href="https://www.instagram.com/webappcraft.id?dmpr=amZidWt6cHVpMTJu" target="_blank" rel="noopener">Instagram</a></li><li><a href="mailto:webappcraft.id@gmail.com">webappcraft.id@gmail.com</a></li><li>
+        <a href="https://wa.me/6287886560386?text=Halo%20WebAppCraft%2C%20saya%20ingin%20konsultasi%20proyek."
+           target="_blank" rel="noopener">
+          Contact Us via WhatsApp ↗
+        </a>
+      </li></ul></div>
     </div>
-  </footer>
+    <div class="copyright"><span>© 2026 WebAppCraft.id. All rights reserved.</span><span>Designed with purpose. Built for growth.</span></div>
+  </div>
+</footer>
 
   <a class="wa-float" href="https://wa.me/6287886560386?text=Halo%20WebAppCraft%2C%20saya%20ingin%20konsultasi%20proyek." aria-label="Contact WebAppCraft">✉ Contact Us</a>
 
